@@ -1,5 +1,7 @@
 ［改訂第3版］Apache Solr入門 (http://gihyo.jp/book/2017/978-4-7741-8930-7) の正誤表です。
 
+※お気づきの点は [SIG SolrJP メーリングリスト](https://groups.google.com/forum/?hl=ja#!forum/sig-solr-jp) までお知らせください。
+
 ## 3章
 
 |修正箇所|誤|正|
