@@ -8,6 +8,19 @@
 |P58 (2箇所)|${EXAMPLE}|${EXAMPLES}|
 |P59 (2箇所)|${EXAMPLE}|${EXAMPLES}|
 |P61 (1箇所)|${EXAMPLE}|${EXAMPLES}|
-|P61 19行 |cd ${EXAMPLE}|cd ${EXAMPLE}/ch03|
+|P61 20行目 |cd ${EXAMPLE}|cd ${EXAMPLE}/ch03|
+
+## 7章
+
+|修正箇所|誤|正|
+|-------|--|--|
+|P198 表7-13 3行3列目(※)|false|true|
+|P198 表7-13 3行8列目(※)|false|true|
+|P198 表7-13 4行4列目|true|false|
+
+※ 「内容を取得するフィールド」は `stored` または `docValues` のいずれかが `true` であれば良い
+
+
+
 
 
