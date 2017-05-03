@@ -4,5 +4,10 @@
 
 |修正箇所|誤|正|
 |-------|--|--|
-|P53 (2箇所)|${EXAMPLE}|${EXAMPLE}|
+|P53 (3箇所)|${EXAMPLE}|${EXAMPLES}|
+|P58 (2箇所)|${EXAMPLE}|${EXAMPLES}|
+|P59 (2箇所)|${EXAMPLE}|${EXAMPLES}|
+|P61 (1箇所)|${EXAMPLE}|${EXAMPLES}|
+|P61 |cd ${EXAMPLE}|cd ${EXAMPLE}/ch03|
+
 
