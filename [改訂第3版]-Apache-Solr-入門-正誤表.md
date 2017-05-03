@@ -10,7 +10,7 @@
 |P58 (2箇所)|${EXAMPLE}|${EXAMPLES}|
 |P59 (2箇所)|${EXAMPLE}|${EXAMPLES}|
 |P61 (1箇所)|${EXAMPLE}|${EXAMPLES}|
-|P61 20行目 |cd ${EXAMPLE}|cd ${EXAMPLE}/ch03|
+|P61 20行目 |cd ${EXAMPLE}|cd ${EXAMPLES}/ch03|
 
 ## 7章
 
