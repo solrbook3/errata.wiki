@@ -8,6 +8,6 @@
 |P58 (2箇所)|${EXAMPLE}|${EXAMPLES}|
 |P59 (2箇所)|${EXAMPLE}|${EXAMPLES}|
 |P61 (1箇所)|${EXAMPLE}|${EXAMPLES}|
-|P61 |cd ${EXAMPLE}|cd ${EXAMPLE}/ch03|
+|P61 19行 |cd ${EXAMPLE}|cd ${EXAMPLE}/ch03|
 
 
