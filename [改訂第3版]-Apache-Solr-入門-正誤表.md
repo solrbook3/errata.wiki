@@ -23,6 +23,15 @@
 
 ※ 「内容を取得するフィールド」は `stored` または `docValues` のいずれかが `true` であれば良い
 
+## 9章
+
+※ 誤りではないですが，印刷するとグレースケールになってしまった色つきの図（グラフ）をここに掲載します。
+
+**P272 図9-21**
+
+![図9-21](https://github.com/solrbook3/errata/blob/master/ch09_image/fig9-21.png)
+
+**P274 図9-22**![図9-22](https://github.com/solrbook3/errata/blob/master/ch09_image/fig9-22.png)
 
 
 
