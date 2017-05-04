@@ -31,7 +31,9 @@
 
 ![図9-21](https://github.com/solrbook3/errata/blob/master/ch09_image/fig9-21.png)
 
-**P274 図9-22**![図9-22](https://github.com/solrbook3/errata/blob/master/ch09_image/fig9-22.png)
+**P274 図9-22**
+
+![図9-22](https://github.com/solrbook3/errata/blob/master/ch09_image/fig9-22.png)
 
 
 
