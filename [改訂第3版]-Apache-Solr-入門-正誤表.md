@@ -6,6 +6,7 @@
 
 |修正箇所|誤|正|
 |-------|--|--|
+|P43 (2箇所)|pub_date|pub_time|
 |P53 (3箇所)|${EXAMPLE}|${EXAMPLES}|
 |P58 (2箇所)|${EXAMPLE}|${EXAMPLES}|
 |P59 (2箇所)|${EXAMPLE}|${EXAMPLES}|
