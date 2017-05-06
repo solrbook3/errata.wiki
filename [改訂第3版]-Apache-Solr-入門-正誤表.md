@@ -37,7 +37,7 @@
 |P266 1行目|lang/sysnonyms_ja.txt|lang/synonyms_ja.txt|
 |P274 「サブクエリによるブースト」項の 2行目|quequery(subquery,default)|query(subquery,default)|
 
-※ 誤りではないですが，印刷した時にグレースケールになってしまった色つきグラフの元データをここに掲載します。
+※ 誤りではないですが，印刷した時にグレースケールになってしまった色つきグラフの元データを以下に掲載します。
 
 **P272 図9-21**
 
