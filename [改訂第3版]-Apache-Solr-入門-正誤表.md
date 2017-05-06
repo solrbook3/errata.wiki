@@ -17,7 +17,7 @@
 
 |修正箇所|誤|正|
 |-------|--|--|
-|P118 1行目 curl コマンドに指定されている URL の fq パラメータ|fq=name:realtime-get|fq=name:sample%2Bdocument|
+|P118 1行目 (curl コマンドに指定されている URL の fq パラメータ)|fq=name:realtime-get|fq=name:sample%20document|
 
 ## 7章
 
