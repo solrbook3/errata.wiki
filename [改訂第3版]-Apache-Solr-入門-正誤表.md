@@ -35,8 +35,12 @@
 |-------|--|--|
 |P247 図9-1|rn|tn|
 |P266 1行目|lang/sysnonyms_ja.txt|lang/synonyms_ja.txt|
-|P266 シノニム定義 4行目|ビッグカメラ => ビックカメラ|ビッグカメラ => ビックカメラ, bic camera|
 |P274 「サブクエリによるブースト」項の 2行目|quequery(subquery,default)|query(subquery,default)|
+
+P266 シノニム定義 4行目
+
+誤) ビッグカメラ => ビックカメラ
+正) ビッグカメラ => ビックカメラ, bic camera
 
 ※ 誤りではないですが，印刷した時にグレースケールになってしまった色つきグラフの元データを以下に掲載します。
 
