@@ -13,6 +13,12 @@
 |P61 (1箇所)|${EXAMPLE}|${EXAMPLES}|
 |P61 20行目 |cd ${EXAMPLE}|cd ${EXAMPLES}/ch03|
 
+## 5章
+
+|修正箇所|誤|正|
+|-------|--|--|
+|P118 1行目 curl コマンドに指定されている URL の fq パラメータ|fq=name:realtime-get|fq=name:sample%2Bdocument|
+
 ## 7章
 
 |修正箇所|誤|正|
