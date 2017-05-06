@@ -31,6 +31,12 @@
 
 ## 9章
 
+|修正箇所|誤|正|
+|-------|--|--|
+|P247 図9-1|rn|tn|
+|P266 1行目|lang/sysnonyms_ja.txt|lang/synonyms_ja.txt|
+|P274 「サブクエリによるブースト」項の 2行目|quequery(subquery,default)|query(subquery,default)|
+
 ※ 誤りではないですが，印刷した時にグレースケールになってしまった色つきグラフの元データをここに掲載します。
 
 **P272 図9-21**
