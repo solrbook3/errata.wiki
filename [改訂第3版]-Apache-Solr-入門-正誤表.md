@@ -1,12 +1,19 @@
 ［改訂第3版］Apache Solr入門 (http://gihyo.jp/book/2017/978-4-7741-8930-7) の正誤表です。
 
 ※お気づきの点は [SIG SolrJP メーリングリスト](https://groups.google.com/forum/?hl=ja#!forum/sig-solr-jp) までお知らせください。
+## 2章
+|修正箇所|誤|正|
+|-------|--|--|
+|P38 (14行目)|[Verbose Output]にチェックをします。|[Verbose Output]のチェックを外します。|
+|P38 (16行目)|[Verbose Output]からチェックを外した状態だと|[Verbose Output]にチェックをした状態だと|
+|P40 (1箇所)|"required":"true"|"required":"true",|
+|P41-44 (8箇所)|"required":"false"|"required":"false",|
+|P43 (2箇所)|pub_date|pub_time|
 
 ## 3章
 
 |修正箇所|誤|正|
 |-------|--|--|
-|P43 (2箇所)|pub_date|pub_time|
 |P48 複数ドキュメントの登録方法2|開始と終了が [] で括られている。また余分な {} がある|正しくは下記（※）を参照|
 |P49 2行目 　　　　　　|登録方法 1 と 2 はともに，ドキュメント全体を角括弧([ と ])で囲む必要があります。これがない場合は，登録時にエラーとなります。|登録方法 1 のみ，JSON の開始と終了を角括弧([ と ])で囲む必要があります。|
 |P53 (3箇所)|${EXAMPLE}|${EXAMPLES}|
