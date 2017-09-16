@@ -49,6 +49,8 @@
 
 |修正箇所|誤|正|
 |-------|--|--|
+|P92 curl コマンドに指定されているリクエストヘッダー|-H 'Conetnt-Type:application/json'|-H 'Content-Type:application/json'|
+|P103 表5-4 9行目|インポート完了に|インポート完了時に|
 |P118 1行目 (curl コマンドに指定されている URL の fq パラメータ)|fq=name:realtime-get|fq=name:sample%20document|
 
 ## 7章
@@ -69,7 +71,11 @@
 |-------|--|--|
 |P247 図9-1|rn|tn|
 |P266 1行目|lang/sysnonyms_ja.txt|lang/synonyms_ja.txt|
+|P271 BM25Similarity 式(2)|(t,f)|tf(t,f)|
+|P271 BM25Similarity 式(3)|termLenPenality|termLenPenalty|
 |P274 「サブクエリによるブースト」項の 2行目|quequery(subquery,default)|query(subquery,default)|
+|P274 「サブクエリによるブースト」項の 13行目|ブースト値を選択や値の増減|ブースト値の選択や、値の増減|
+|P295 検索クエリ文字列|title:'0.14534872'^1.0|title:'検索'^0.14534872|
 
 P266 シノニム定義 4行目
 
@@ -93,6 +99,9 @@ P266 シノニム定義 4行目
 
 ![図9-22](https://github.com/solrbook3/errata/blob/master/ch09_image/fig9-22.png)
 
+## 10章
 
-
-
+|修正箇所|誤|正|
+|-------|--|--|
+|P307 「管理画面からの確認」項の 1行目|[Plungins/Stats]|[Plugins/Stats]|
+|P321 10行目|SolrCloud のクラスター数|SolrCloud の 1 クラスターあたりのノード数|
