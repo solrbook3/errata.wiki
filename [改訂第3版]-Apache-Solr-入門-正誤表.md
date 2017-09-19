@@ -45,14 +45,6 @@
 }
 ```
 
-## 6章
-
-|修正箇所|誤|正|
-|-------|--|--|
-|P151 表6-22 group.queryのサンプルで、フィールド名と値のセパレータ(:)がない | group.query=`age[* TO 9]`&group.query=`age[10 TO 19]` | group.query=`age:[* TO 9]`&group.query=`age:[10 TO 19]` |
-|P166 表6-31 "定数”の説明 | `浮動小数定数`の記述 | `浮動小数点数`の記述 |
-
-
 ## 5章
 
 |修正箇所|誤|正|
@@ -60,6 +52,13 @@
 |P92 curl コマンドに指定されているリクエストヘッダー|-H 'Conetnt-Type:application/json'|-H 'Content-Type:application/json'|
 |P103 表5-4 9行目|インポート完了に|インポート完了時に|
 |P118 1行目 (curl コマンドに指定されている URL の fq パラメータ)|fq=name:realtime-get|fq=name:sample%20document|
+
+## 6章
+
+|修正箇所|誤|正|
+|-------|--|--|
+|P151 表6-22 group.queryのサンプルで、フィールド名と値のセパレータ(:)がない | group.query=`age[* TO 9]`&group.query=`age[10 TO 19]` | group.query=`age:[* TO 9]`&group.query=`age:[10 TO 19]` |
+|P166 表6-31 "定数”の説明 | `浮動小数定数`の記述 | `浮動小数点数`の記述 |
 
 ## 7章
 
