@@ -64,7 +64,7 @@
 
 |修正箇所|誤|正|
 |-------|--|--|
-|P179| <fieldType name="string" class="solr.StrField" sortMissingLast="true" /> `フィールド`|<fieldType name="string" class="solr.StrField" sortMissingLast="true" /> `フィールドタイプ`|
+|P179| ```<fieldType name="string" class="solr.StrField" sortMissingLast="true" />``` `フィールド`|<fieldType name="string" class="solr.StrField" sortMissingLast="true" /> `フィールドタイプ`|
 |P180| `正規表現` を使ってあらかじめフィールド名をルール化しておき| `ワイルドカード` を使ってあらかじめフィールド名をルール化しておき|
 |P198 表7-13 3行3列目(※)|false|true|
 |P198 表7-13 3行8列目(※)|-|true|
