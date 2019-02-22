@@ -2,7 +2,7 @@
 
 ※お気づきの点は [SIG SolrJP メーリングリスト](https://groups.google.com/forum/?hl=ja#!forum/sig-solr-jp) までお知らせください。
 
-謝辞：荒引様，中村様，ご指摘ありがとうございます。
+謝辞：荒引様，Nagasawa様, 中村様，ご指摘ありがとうございます。
 
 ## 2章
 |修正箇所|誤|正|
